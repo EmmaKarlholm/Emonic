@@ -1,6 +1,6 @@
 ﻿namespace Emonic
 {
-    internal class DataHandling
+    public class DataHandling
     {
         /// <summary>
         /// Attempts to transform supplied string to integer. Returns value as integer and a boolean where true means success and false means something went wrong.

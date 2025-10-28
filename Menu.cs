@@ -1,6 +1,6 @@
 ﻿namespace Emonic
 {
-    internal class Menu
+    public class Menu
     {
         /// <summary>
         /// The method which renders the menu on screen.

@@ -2,7 +2,7 @@
 
 namespace Emonic
 {
-    internal class DrawText
+    public class DrawText
     {
         /// <summary>
         /// Draws arbitrary text on arbitrary parts of the screen.

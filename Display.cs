@@ -3,7 +3,7 @@
     /// <summary>
     /// Displays various screens.
     /// </summary>
-    internal class Display
+    public class Display
     {
         /// <summary>
         /// Shows error message to the user on screen without crashing the application.

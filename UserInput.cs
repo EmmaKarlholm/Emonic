@@ -6,7 +6,7 @@ namespace Emonic
     /// <summary>
     /// A class containing methods for handling terminal user inputs.
     /// </summary>
-    internal class UserInput
+    public class UserInput
     {
         //
         //
