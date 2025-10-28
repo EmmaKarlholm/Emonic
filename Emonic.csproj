@@ -4,10 +4,13 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-	<!-- NuGet metadata -->
+	  <GenerateDocumentationFile>true</GenerateDocumentationFile>
+	  <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	  <IncludeSymbols>true</IncludeSymbols>
+	  <IncludeSource>true</IncludeSource>
+	  <!-- NuGet metadata -->
 	<PackageId>Emonic</PackageId>
-	<Version>1.0.7</Version>
+	<Version>1.0.8</Version>
 	<Authors>Emma Karlholm</Authors>
 	<Product>Emonic</Product>
 	<Description>A collection of mneumonic C# classes.</Description>
@@ -15,4 +18,7 @@
 	<RepositoryUrl>https://github.com/EmmaKarlholm/Emonic</RepositoryUrl>
   </PropertyGroup>
 
+	<ItemGroup>
+		<None Include="$(OutputPath)$(AssemblyName).xml" pack="true" packagepath="" />
+	</ItemGroup>
 </Project>

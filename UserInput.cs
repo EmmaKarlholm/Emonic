@@ -126,6 +126,7 @@ namespace Emonic
         /// Ensures user inputs a number of Int or Double type, prompting until they do.
         /// </summary>
         /// <typeparam name="T">int or double</typeparam>
+        /// <param name="variableType">Type of variable</param>
         /// <param name="valueType">Any, Positive or Negative</param>
         /// <param name="allowZero">If 0 is an accepted input or not</param>
         /// <returns></returns>
@@ -139,6 +140,7 @@ namespace Emonic
         /// Performs the actual logic from its API methods.
         /// </summary>
         /// <typeparam name="T">Int or Double</typeparam>
+        /// <param name="variableType">Type of variable</param>
         /// <param name="valueType">Any, Positive or negative</param>
         /// <param name="allowZero">If 0 is an accepted input or not</param>
         /// <returns></returns>
@@ -354,11 +356,30 @@ namespace Emonic
         /// Expected inputted variable type. String, Integer or Double
         /// </summary>
         public enum VariableType
-        {
+        { 
+            /// <summary>
+            /// Variable is string
+            /// </summary>
             String,
+
+            /// <summary>
+            /// Variable is integer
+            /// </summary>
             Integer,
+
+            /// <summary>
+            /// Variable is double
+            /// </summary>
             Double,
+
+            /// <summary>
+            /// Variable is decimal
+            /// </summary>
             Decimal,
+
+            /// <summary>
+            /// Variable is number
+            /// </summary>
             Number
         }
 
@@ -367,8 +388,19 @@ namespace Emonic
         /// </summary>
         public enum ValueType
         {
+            /// <summary>
+            /// The value can be either positive or negative.
+            /// </summary>
             Any,
+
+            /// <summary>
+            /// The value must be positive.
+            /// </summary>
             Positive,
+
+            /// <summary>
+            /// The value must be negative.
+            /// </summary>
             Negative
         }
 

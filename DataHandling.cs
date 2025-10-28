@@ -1,5 +1,8 @@
 ﻿namespace Emonic
 {
+    /// <summary>
+    /// Various common data handling methods are found here.
+    /// </summary>
     public class DataHandling
     {
         /// <summary>

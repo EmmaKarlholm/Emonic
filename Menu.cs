@@ -1,5 +1,8 @@
 ﻿namespace Emonic
 {
+    /// <summary>
+    /// An interactive menu.
+    /// </summary>
     public class Menu
     {
         /// <summary>

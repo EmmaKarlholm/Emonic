@@ -2,6 +2,9 @@
 
 namespace Emonic
 {
+    /// <summary>
+    /// Handles drawing text inside your console in various ways.
+    /// </summary>
     public class DrawText
     {
         /// <summary>
