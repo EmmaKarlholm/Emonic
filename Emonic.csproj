@@ -7,7 +7,7 @@
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	<!-- NuGet metadata -->
 	<PackageId>Emonic</PackageId>
-	<Version>1.0.5</Version>
+	<Version>1.0.6</Version>
 	<Authors>Emma Karlholm</Authors>
 	<Product>Emonic</Product>
 	<Description>A collection of mneumonic C# classes.</Description>

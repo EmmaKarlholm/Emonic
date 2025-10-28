@@ -1,2 +1,2 @@
 ﻿# Emonic
-A collection of mneumonic C# classes.
+A collection of mneumonic C# classes for .NET development.
