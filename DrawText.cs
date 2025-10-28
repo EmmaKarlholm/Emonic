@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using static Emonic.Enums;
 
-namespace Emonic.classes.imported
+namespace Emonic
 {
     internal class DrawText
     {
