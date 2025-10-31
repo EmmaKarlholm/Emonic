@@ -1,4 +1,4 @@
-﻿using static Emonic.Enums;
+﻿using static Emonic.Emonicnums;
 
 namespace Emonic
 {

@@ -3,7 +3,7 @@
     /// <summary>
     /// Public Emonic enums.
     /// </summary>
-    public class Enums
+    public class Emonicnums
     {
         /// <summary>
         /// Reference of which kind of box is desired.
