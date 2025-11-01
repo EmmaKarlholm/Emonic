@@ -20,6 +20,19 @@
         }
 
         /// <summary>
+        /// Properly sleeps the current thread, blocking user from buffering inputs.
+        /// </summary>
+        /// <param name="milliseconds">How long to sleep in milliseconds</param>
+        public static void Wait(int milliseconds)
+        {
+            Thread.Sleep(milliseconds);
+            while (Console.KeyAvailable)
+            { 
+                Console.ReadKey(true);
+            }
+        }
+
+        /// <summary>
         /// Prompts user for keyboard input before code execution continues.
         /// </summary>
         public static void Pause()
@@ -27,6 +40,5 @@
             Console.WriteLine("\n\tPress any key . . .");
             Console.ReadKey();
         }
-
     }
 }
