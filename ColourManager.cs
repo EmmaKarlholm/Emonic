@@ -1,4 +1,4 @@
-﻿namespace bank_app.Utility.UI
+﻿namespace Emonic
 {
     /// <summary>
     /// Class which handles ANSI colour code output to the console.
@@ -9,7 +9,7 @@
         /// Sets the console's foreground ANSI colour directly.
         /// </summary>
         /// <param name="choice">Enum representing a colour</param>
-        public static void Set(ColourFG choice)
+        public static void Set(Emonicnums.ColourFG choice)
         {
             string colour = Return(choice);
             Console.Write(colour);
@@ -19,7 +19,7 @@
         /// Sets the console's background ANSI colour directly.
         /// </summary>
         /// <param name="choice">Enum representing a colour</param>
-        public static void Set(ColourBG choice)
+        public static void Set(Emonicnums.ColourBG choice)
         {
             string colour = Return(choice);
             Console.Write(colour);
@@ -30,62 +30,62 @@
         /// </summary>
         /// <param name="choice">Enum representing a colour</param>
         /// <returns>ANSI colour code as string</returns>
-        public static string Return(ColourFG choice)
+        public static string Return(Emonicnums.ColourFG choice)
         {
             switch (choice)
             {
-                case ColourFG.None:
+                case Emonicnums.ColourFG.None:
                     return string.Empty;
 
-                case ColourFG.Reset:
+                case Emonicnums.ColourFG.Reset:
                     return "\u001b[39m";
 
-                case ColourFG.Black:
+                case Emonicnums.ColourFG.Black:
                     return "\u001b[30m";
 
-                case ColourFG.BlackBright:
+                case Emonicnums.ColourFG.BlackBright:
                     return "\u001b[90m";
 
-                case ColourFG.Blue:
+                case Emonicnums.ColourFG.Blue:
                     return "\u001b[34m";
 
-                case ColourFG.BlueBright:
+                case Emonicnums.ColourFG.BlueBright:
                     return "\u001b[94m";
 
-                case ColourFG.Cyan:
+                case Emonicnums.ColourFG.Cyan:
                     return "\u001b[36m";
 
-                case ColourFG.CyanBright:
+                case Emonicnums.ColourFG.CyanBright:
                     return "\u001b[96m";
 
-                case ColourFG.Green:
+                case Emonicnums.ColourFG.Green:
                     return "\u001b[32m";
 
-                case ColourFG.GreenBright:
+                case Emonicnums.ColourFG.GreenBright:
                     return "\u001b[92m";
 
-                case ColourFG.Magenta:
+                case Emonicnums.ColourFG.Magenta:
                     return "\u001b[35m";
 
-                case ColourFG.MagentaBright:
+                case Emonicnums.ColourFG.MagentaBright:
                     return "\u001b[95m";
 
-                case ColourFG.Red:
+                case Emonicnums.ColourFG.Red:
                     return "\u001b[31m";
 
-                case ColourFG.RedBright:
+                case Emonicnums.ColourFG.RedBright:
                     return "\u001b[91m";
 
-                case ColourFG.White:
+                case Emonicnums.ColourFG.White:
                     return "\u001b[37m";
 
-                case ColourFG.WhiteBright:
+                case Emonicnums.ColourFG.WhiteBright:
                     return "\u001b[97m";
 
-                case ColourFG.Yellow:
+                case Emonicnums.ColourFG.Yellow:
                     return "\u001b[33m";
 
-                case ColourFG.YellowBright:
+                case Emonicnums.ColourFG.YellowBright:
                     return "\u001b[93m";
 
                 default: // Same as ColourFG.Reset
@@ -98,62 +98,62 @@
         /// </summary>
         /// <param name="choice">Enum representing a colour</param>
         /// <returns>ANSI colour code as string</returns>
-        public static string Return(ColourBG choice)
+        public static string Return(Emonicnums.ColourBG choice)
         {
             switch (choice)
             {
-                case ColourBG.None:
+                case Emonicnums.ColourBG.None:
                     return string.Empty;
 
-                case ColourBG.Reset:
+                case Emonicnums.ColourBG.Reset:
                     return "\u001b[49m";
 
-                case ColourBG.Black:
+                case Emonicnums.ColourBG.Black:
                     return "\u001b[40m";
 
-                case ColourBG.BlackBright:
+                case Emonicnums.ColourBG.BlackBright:
                     return "\u001b[100m";
 
-                case ColourBG.Blue:
+                case Emonicnums.ColourBG.Blue:
                     return "\u001b[44m";
 
-                case ColourBG.BlueBright:
+                case Emonicnums.ColourBG.BlueBright:
                     return "\u001b[104m";
 
-                case ColourBG.Cyan:
+                case Emonicnums.ColourBG.Cyan:
                     return "\u001b[46m";
 
-                case ColourBG.CyanBright:
+                case Emonicnums.ColourBG.CyanBright:
                     return "\u001b[106m";
 
-                case ColourBG.Green:
+                case Emonicnums.ColourBG.Green:
                     return "\u001b[42m";
 
-                case ColourBG.GreenBright:
+                case Emonicnums.ColourBG.GreenBright:
                     return "\u001b[102m";
 
-                case ColourBG.Magenta:
+                case Emonicnums.ColourBG.Magenta:
                     return "\u001b[45m";
 
-                case ColourBG.MagentaBright:
+                case Emonicnums.ColourBG.MagentaBright:
                     return "\u001b[105m";
 
-                case ColourBG.Red:
+                case Emonicnums.ColourBG.Red:
                     return "\u001b[41m";
 
-                case ColourBG.RedBright:
+                case Emonicnums.ColourBG.RedBright:
                     return "\u001b[101m";
 
-                case ColourBG.White:
+                case Emonicnums.ColourBG.White:
                     return "\u001b[47m";
 
-                case ColourBG.WhiteBright:
+                case Emonicnums.ColourBG.WhiteBright:
                     return "\u001b[107m";
 
-                case ColourBG.Yellow:
+                case Emonicnums.ColourBG.Yellow:
                     return "\u001b[43m";
 
-                case ColourBG.YellowBright:
+                case Emonicnums.ColourBG.YellowBright:
                     return "\u001b[103m";
 
                 default: // Same as ColourBG.Reset
@@ -167,30 +167,30 @@
         /// <param name="text">Text to be printed on screen</param>
         /// <param name="foreground">Foreground colour. Default is reset</param>
         /// <param name="background">Background colour. Default is reset</param>
-        public static void Write(string text, ColourFG foreground = ColourFG.None, ColourBG background = ColourBG.None)
+        public static void Write(string text, Emonicnums.ColourFG foreground = Emonicnums.ColourFG.None, Emonicnums.ColourBG background = Emonicnums.ColourBG.None)
         {
             string colourFG = Return(foreground);
             string colourBG = Return(background);
 
             string resetFG = string.Empty;
-            if (foreground == ColourFG.None)
+            if (foreground == Emonicnums.ColourFG.None)
             {
-                resetFG = Return(ColourFG.None);
+                resetFG = Return(Emonicnums.ColourFG.None);
             }
             else
             {
-                resetFG = Return(ColourFG.Reset);
+                resetFG = Return(Emonicnums.ColourFG.Reset);
 
             }
 
             string resetBG = string.Empty;
-            if (background == ColourBG.None)
+            if (background == Emonicnums.ColourBG.None)
             {
-                resetBG = Return(ColourBG.None);
+                resetBG = Return(Emonicnums.ColourBG.None);
             }
             else
             {
-                resetBG = Return(ColourBG.Reset);
+                resetBG = Return(Emonicnums.ColourBG.Reset);
             }
             Console.Write($"{colourFG}{colourBG}{text}{resetFG}{resetBG}");
         }
