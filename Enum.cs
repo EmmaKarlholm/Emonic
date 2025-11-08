@@ -61,5 +61,197 @@
             /// </summary>
             Vertical
         }
+
+        /// <summary>
+        /// A set of foreground/text colours to be used with ColourManager.
+        /// </summary>
+        public enum ColourFG
+        {
+            /// <summary>
+            /// Does not set a new colour.
+            /// </summary>
+            None,
+
+            /// <summary>
+            /// Resets the text colour to terminal standard.
+            /// </summary>
+            Reset,
+
+            /// <summary>
+            /// Sets the text colour to black.
+            /// </summary>
+            Black,
+
+            /// <summary>
+            /// Sets the text colour to bright black, or grey.
+            /// </summary>
+            BlackBright,
+
+            /// <summary>
+            /// Sets the text colour to blue.
+            /// </summary>
+            Blue,
+
+            /// <summary>
+            /// Sets the text colour to bright blue.
+            /// </summary>
+            BlueBright,
+
+            /// <summary>
+            /// Sets the text colour to cyan.
+            /// </summary>
+            Cyan,
+
+            /// <summary>
+            /// Sets the text colour to bright cyan.
+            /// </summary>
+            CyanBright,
+
+            /// <summary>
+            /// Sets the text colour to green.
+            /// </summary>
+            Green,
+
+            /// <summary>
+            /// Sets the text colour to bright green.
+            /// </summary>
+            GreenBright,
+
+            /// <summary>
+            /// Sets the text colour to magenta.
+            /// </summary>
+            Magenta,
+
+            /// <summary>
+            /// Sets the text colour to bright magenta.
+            /// </summary>
+            MagentaBright,
+
+            /// <summary>
+            /// Sets the text colour to red.
+            /// </summary>
+            Red,
+
+            /// <summary>
+            /// Sets the text colour to bright red.
+            /// </summary>
+            RedBright,
+
+            /// <summary>
+            /// Sets the text colour to white.
+            /// </summary>
+            White,
+
+            /// <summary>
+            /// Sets the text colour to bright white.
+            /// </summary>
+            WhiteBright,
+
+            /// <summary>
+            /// Sets the text colour to yellow.
+            /// </summary>
+            Yellow,
+
+            /// <summary>
+            /// Sets the text colour to bright yellow.
+            /// </summary>
+            YellowBright
+        }
+
+        /// <summary>
+        /// A set of background colours to be used with ColourManager.
+        /// </summary>
+        public enum ColourBG
+        {
+            /// <summary>
+            /// Does not set a new colour.
+            /// </summary>
+            None,
+
+            /// <summary>
+            /// Resets the background colour to terminal standard.
+            /// </summary>
+            Reset,
+
+            /// <summary>
+            /// Sets the background colour to black.
+            /// </summary>
+            Black,
+
+            /// <summary>
+            /// Sets the background colour to bright black, or grey.
+            /// </summary>
+            BlackBright,
+
+            /// <summary>
+            /// Sets the background colour to blue.
+            /// </summary>
+            Blue,
+
+            /// <summary>
+            /// Sets the background colour to bright blue.
+            /// </summary>
+            BlueBright,
+
+            /// <summary>
+            /// Sets the background colour to cyan.
+            /// </summary>
+            Cyan,
+
+            /// <summary>
+            /// Sets the background colour to bright cyan.
+            /// </summary>
+            CyanBright,
+
+            /// <summary>
+            /// Sets the background colour to green.
+            /// </summary>
+            Green,
+
+            /// <summary>
+            /// Sets the background colour to bright green.
+            /// </summary>
+            GreenBright,
+
+            /// <summary>
+            /// Sets the background colour to magenta.
+            /// </summary>
+            Magenta,
+
+            /// <summary>
+            /// Sets the background colour to bright magenta.
+            /// </summary>
+            MagentaBright,
+
+            /// <summary>
+            /// Sets the background colour to red.
+            /// </summary>
+            Red,
+
+            /// <summary>
+            /// Sets the background colour to bright red.
+            /// </summary>
+            RedBright,
+
+            /// <summary>
+            /// Sets the background colour to white.
+            /// </summary>
+            White,
+
+            /// <summary>
+            /// Sets the background colour to bright white.
+            /// </summary>
+            WhiteBright,
+
+            /// <summary>
+            /// Sets the background colour to yellow.
+            /// </summary>
+            Yellow,
+
+            /// <summary>
+            /// Sets the background colour to bright yellow.
+            /// </summary>
+            YellowBright,
+        }
     }
 }
