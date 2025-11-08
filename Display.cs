@@ -28,7 +28,10 @@
         public static void Error(string message, bool exitAfter)
         {
             Console.SetCursorPosition(0, 0);
+            #pragma warning disable CS0618
             ErrorMessage(message);
+            #pragma warning restore CS0618
+
             if (exitAfter)
             {
                 Environment.Exit(1);

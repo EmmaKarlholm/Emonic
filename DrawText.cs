@@ -37,7 +37,7 @@ namespace Emonic
             }
             else
             {
-                Display.ErrorMessage($"Could not find file \"${fileName}\"!");
+                Display.Error($"Could not find file \"${fileName}\"!", true);
                 Environment.Exit(1);
             }
         }
@@ -59,7 +59,7 @@ namespace Emonic
             }
             else
             {
-                Display.ErrorMessage($"Could not find file \"${fileName}\"!");
+                Display.Error($"Could not find file \"${fileName}\"!", true);
                 Environment.Exit(1);
             }
         }
