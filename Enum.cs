@@ -253,5 +253,22 @@
             /// </summary>
             YellowBright,
         }
+        
+        /// <summary>
+        /// Describes whether something is going or positioned Up or Down.
+        /// </summary>
+        public enum UpOrDown
+        {
+            /// <summary>
+            /// Position or going Up.
+            /// </summary>
+            Up,
+
+            /// <summary>
+            /// Position or going Down.
+            /// </summary>
+            Down
+        }
+
     }
 }
