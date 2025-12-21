@@ -1,10 +1,16 @@
-﻿using System;
+﻿using Emonic;
+using System;
 using System.Collections.Generic;
 using System.Text;
+using static Emonic.Emonicnums;
+
 
 namespace BetterMenu
 {
-    internal class BetterMenu
+    /// <summary>
+    /// A Better menu than the original Menu(), allowing you to run any method.
+    /// </summary>
+    public class BetterMenu
     {
         private List<MenuOption> MenuOptions;
         private int CurrentIndex = 0;
@@ -12,18 +18,27 @@ namespace BetterMenu
         private int Width = 0;
         private bool PrepareScreenUpdate = false;
 
+        /// <summary>
+        /// A Better menu than the original Menu(), allowing you to run any method.
+        /// </summary>
         public BetterMenu()
         {
             MenuOptions = new List<MenuOption>();
         }
 
-
+        /// <summary>
+        /// Starts execution of the newly created 
+        /// </summary>
         public void Start()
         {
             int originX = Console.CursorLeft;
             int originY = Console.CursorTop;
             if (originY + MenuOptions.Count > Console.WindowHeight)
             {
+                // Windows terminals do not have their defaults changed when a program
+                // changes the terminal size. This cannot be assumed of terminals running
+                // on other OSes. It also cannot be assumed of non-Microsoft terminals
+                // running on Windows, but that is a sacrifice I'm willing to make.
                 #if WINDOWS
                     Console.WindowHeight = originY + MenuOptions.Count;
                 #endif
@@ -47,6 +62,10 @@ namespace BetterMenu
                 switch (pressed.Key)
                 {
                     case ConsoleKey.Enter:
+                        if (MenuOptions.Count == 0)
+                        {
+                            Display.Error("Attempted to activate menu option when menu is empty.", true);
+                        }
                         MenuOptions[CurrentIndex].Execute();
                         break;
 
@@ -77,6 +96,10 @@ namespace BetterMenu
 
         }
 
+        /// <summary>
+        /// Adds another menu option to the menu.
+        /// </summary>
+        /// <param name="option"></param>
         public void AddOption(MenuOption option)
         {
             MenuOptions.Add(option);
@@ -102,24 +125,28 @@ namespace BetterMenu
             }
         }
     }
-
-    internal enum UpOrDown
-    {
-        Up,
-        Down
-    }
 }
 
-
-internal class MenuOption
+/// <summary>
+/// A menu option to be used inside a BetterMenu.
+/// </summary>
+public class MenuOption
 {
-    internal string Label;
-    private Action MenuAction;
+    /// <summary>
+    /// The text on the menu option.
+    /// </summary>
+    public string Label { get; }
+    private readonly Action _action;
 
+    /// <summary>
+    /// Constructs a new menu option to be used inside a BetterMenu.
+    /// </summary>
+    /// <param name="label">The text on the menu option.</param>
+    /// <param name="menuAction">What happens when the user presses the button</param>
     public MenuOption(string label, Action menuAction)
     {
         Label = label;
-        MenuAction = menuAction;
+        _action = menuAction;
     }
 
 
@@ -147,7 +174,6 @@ internal class MenuOption
         }
     }
 
-
     private void DisplayFocus(bool isFocused)
     {
         if (isFocused)
@@ -161,8 +187,9 @@ internal class MenuOption
         }
     }
 
-    public void Execute()
+
+    internal void Execute()
     {
-        MenuAction.Invoke();
+        _action.Invoke();
     }
 }
