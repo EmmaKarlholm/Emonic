@@ -125,71 +125,72 @@ namespace Emonic
             }
         }
     }
-}
 
-/// <summary>
-/// A menu option to be used inside a BetterMenu.
-/// </summary>
-public class MenuOption
-{
-    /// <summary>
-    /// The text on the menu option.
-    /// </summary>
-    public string Label { get; }
-    private readonly Action _action;
 
     /// <summary>
-    /// Constructs a new menu option to be used inside a BetterMenu.
+    /// A menu option to be used inside a BetterMenu.
     /// </summary>
-    /// <param name="label">The text on the menu option.</param>
-    /// <param name="menuAction">What happens when the user presses the button</param>
-    public MenuOption(string label, Action menuAction)
+    public class MenuOption
     {
-        Label = label;
-        _action = menuAction;
-    }
+        /// <summary>
+        /// The text on the menu option.
+        /// </summary>
+        public string Label { get; }
+        private readonly Action _action;
 
-
-    private void DrawBackground(int width)
-    {
-        Console.Write(new string(' ', width + 2));
-    }
-
-    internal void Render(bool isFocused, int x, int y, int width)
-    {
-        Console.SetCursorPosition(x, y);
-        if (isFocused)
+        /// <summary>
+        /// Constructs a new menu option to be used inside a BetterMenu.
+        /// </summary>
+        /// <param name="label">The text on the menu option.</param>
+        /// <param name="menuAction">What happens when the user presses the button</param>
+        public MenuOption(string label, Action menuAction)
         {
-            DisplayFocus(true);
-            DrawBackground(width);
+            Label = label;
+            _action = menuAction;
+        }
+
+
+        private void DrawBackground(int width)
+        {
+            Console.Write(new string(' ', width + 2));
+        }
+
+        internal void Render(bool isFocused, int x, int y, int width)
+        {
             Console.SetCursorPosition(x, y);
-            Console.Write($" {Label}");
-            DisplayFocus(false);
+            if (isFocused)
+            {
+                DisplayFocus(true);
+                DrawBackground(width);
+                Console.SetCursorPosition(x, y);
+                Console.Write($" {Label}");
+                DisplayFocus(false);
+            }
+            else
+            {
+                DrawBackground(width);
+                Console.SetCursorPosition(x, y);
+                Console.Write($" {Label}");
+            }
         }
-        else
-        {
-            DrawBackground(width);
-            Console.SetCursorPosition(x, y);
-            Console.Write($" {Label}");
-        }
-    }
 
-    private void DisplayFocus(bool isFocused)
-    {
-        if (isFocused)
+        private void DisplayFocus(bool isFocused)
         {
-            Console.ForegroundColor = ConsoleColor.Black;
-            Console.BackgroundColor = ConsoleColor.White;
+            if (isFocused)
+            {
+                Console.ForegroundColor = ConsoleColor.Black;
+                Console.BackgroundColor = ConsoleColor.White;
+            }
+            else
+            {
+                Console.ResetColor();
+            }
         }
-        else
-        {
-            Console.ResetColor();
-        }
-    }
 
 
-    internal void Execute()
-    {
-        _action.Invoke();
+        internal void Execute()
+        {
+            _action.Invoke();
+        }
     }
 }
