@@ -5,7 +5,7 @@ using System.Text;
 using static Emonic.Emonicnums;
 
 
-namespace BetterMenu
+namespace Emonic
 {
     /// <summary>
     /// A Better menu than the original Menu(), allowing you to run any method.
