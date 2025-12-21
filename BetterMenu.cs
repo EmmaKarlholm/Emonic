@@ -33,6 +33,9 @@ namespace Emonic
         {
             int originX = Console.CursorLeft;
             int originY = Console.CursorTop;
+            CurrentIndex = 0;
+            OldIndex = 0;
+
             if (originY + MenuOptions.Count > Console.WindowHeight)
             {
                 // Windows terminals do not have their defaults changed when a program
