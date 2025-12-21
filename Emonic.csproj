@@ -10,7 +10,7 @@
 	  <IncludeSource>true</IncludeSource>
 	  <!-- NuGet metadata -->
 	<PackageId>Emonic</PackageId>
-	<Version>1.0.14</Version>
+	<Version>1.0.15</Version>
 	<Authors>Emoni</Authors>
 	<Product>Emonic</Product>
 	<Description>A collection of mneumonic C# classes.</Description>
