@@ -62,18 +62,22 @@ namespace Emonic
                 switch (pressed.Key)
                 {
                     case ConsoleKey.Enter:
+                    case ConsoleKey.F:
+                    case ConsoleKey.E:
                         if (MenuOptions.Count == 0)
                         {
                             Display.Error("Attempted to activate menu option when menu is empty.", true);
                         }
                         MenuOptions[CurrentIndex].Execute();
-                        break;
+                        return;
 
                     case ConsoleKey.UpArrow:
+                    case ConsoleKey.W:
                         Scroll(UpOrDown.Up);
                         break;
 
                     case ConsoleKey.DownArrow:
+                    case ConsoleKey.S:
                         Scroll(UpOrDown.Down);
                         break;
                 }
